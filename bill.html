@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electricity Bill Calculator</title>
+    <link rel="stylesheet" href="bill.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>2500030221_Salam Munna</h2>
+        <h2 id="bol">Electricity Bill Calculator</h2>
+
+        <h3>Current Tariff Slabs</h3>
+
+        <table >
+            <tr class="tab">
+                <th>Units</th>
+                <th>Rate per Unit (₹)</th>
+            </tr>
+            <tr>
+                <td>0 - 100</td>
+                <td>5</td>
+            </tr>
+            <tr>
+                <td>101 - 200</td>
+                <td>7</td>
+            </tr>
+            <tr>
+                <td>201 and above</td>
+                <td>10</td>
+            </tr>
+        </table>
+        <label>Enter Units Consumed</label>
+        <input type="number" id="units" placeholder="Enter units">
+
+        <button onclick="calculateBill()">Calculate</button>
+
+        <p id="result"></p>
+    </div>
+
+    <script src="bill.js"></script>
+    <div class="footer" style="background-color:red;">
+       
+        </div>
+</body>
+</html>

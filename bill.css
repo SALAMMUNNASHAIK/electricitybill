@@ -1,0 +1,79 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef1f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-image: url(abstract-view-high-voltage-electricity-cables-sparking-bright-neon-light-against-blurred-industrial-background-abstract-400130712.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+.container {
+    width: 520px;                  /* Increased width */
+    background: #fff;
+    padding: 40px;                 /* More padding */
+    border-radius: 14px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 15px;
+    font-size: 26px;               /* Bigger heading */
+}
+
+h3 {
+    font-size: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 25px;
+    font-size: 18px;             
+}
+
+table, th, td {
+    border: 1px solid #aaa;
+}
+
+th, td {
+    padding: 10px;
+}
+
+input {
+    width: 92%;
+    padding: 14px;
+    font-size: 18px;               
+    margin: 12px 0;
+    border: 1px solid #1a1a1a;
+    border-radius: 6px;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #9bf30d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 20px;               
+    cursor: pointer;
+}
+
+button:hover {
+    background: #fd14d6;
+}
+
+#result {
+    margin-top: 18px;
+    font-size: 22px;              
+    font-weight: bold;
+    color: green;
+}
+.tab{
+  color:black
+}
